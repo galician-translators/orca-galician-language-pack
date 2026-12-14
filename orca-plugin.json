@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "galician-language-pack",
   "name": "Galician Language Pack (Galego)",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
   "description": "Complete Galician (gl) UI translation for Orca, following Proxecto Trasno and Real Academia Galega (RAG) conventions.",
   "engines": {
